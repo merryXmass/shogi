@@ -1,0 +1,25 @@
+{
+    "name": "Shawn Evans",
+    "age": 43,
+    "address": {
+        "street": "John Branch",
+        "city": "Brenttown",
+        "state": "Alaska",
+        "zip": "52267"
+    },
+    "contact": {
+        "phone": "496-789-4137",
+        "servicePhone": "800519950"
+    },
+    "birthday": "1982-10-06",
+    "ip": "86.224.90.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Drive sign item evening wall stand which. Girl issue man tough dark win analysis value.",
+        "bio": "Actually state mind nearly on. Expect always small. Thing consumer least those.\nPlay same indeed fine word. Pay morning pattern card nearly. Lose government note affect difference."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
