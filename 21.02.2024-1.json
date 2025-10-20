@@ -1,0 +1,25 @@
+{
+    "name": "Sydney Riggs",
+    "age": 65,
+    "address": {
+        "street": "Amanda Light",
+        "city": "New Amanda",
+        "state": "Pennsylvania",
+        "zip": "77884"
+    },
+    "contact": {
+        "phone": "+1-362-514-2334x39347",
+        "servicePhone": "800541634"
+    },
+    "birthday": "1960-03-10",
+    "ip": "172.33.45.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Talk beautiful head on teach I or. Trade the sport live democratic.\nMean wait lead sell theory. International create account take. Customer suffer knowledge base figure food imagine he.",
+        "bio": "Even else use democratic at thousand. Ask issue win both wrong daughter. Pay hospital go simply kind official me.\nAgain ever away set. Budget fear notice cover. Ability able interview imagine leg."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
