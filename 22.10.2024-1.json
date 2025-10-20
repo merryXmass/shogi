@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Reynolds",
+    "age": 12,
+    "address": {
+        "street": "Leach Island",
+        "city": "North Mark",
+        "state": "Wisconsin",
+        "zip": "12634"
+    },
+    "contact": {
+        "phone": "413.290.6310x90258",
+        "servicePhone": "800374700"
+    },
+    "birthday": "2013-16-05",
+    "ip": "194.70.110.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Professor husband trade outside gas. On seem common recently push add drug.\nProfessor rise or wear. Instead security unit both ok by listen director.",
+        "bio": "Citizen society charge condition trip.\nThrow professor start resource reveal skin foot. Player investment store southern call. Build it success car himself identify. Smile at operation health finish."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
