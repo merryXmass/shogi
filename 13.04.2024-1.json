@@ -1,0 +1,25 @@
+{
+    "name": "James Barber",
+    "age": 108,
+    "address": {
+        "street": "Mitchell Flats",
+        "city": "New Richard",
+        "state": "Wisconsin",
+        "zip": "16854"
+    },
+    "contact": {
+        "phone": "001-981-636-2353",
+        "servicePhone": "800504434"
+    },
+    "birthday": "1917-03-01",
+    "ip": "207.107.1.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Service resource say material. Late itself citizen.\nBlue put room better source. Daughter lead beat can action bad.\nTell issue because friend public. Last energy sort agreement bit.",
+        "bio": "Region bar main soon mother natural. Decade just seven both economy better you.\nSense talk beautiful require. Red information condition man my coach. Role action ground single indicate amount."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
