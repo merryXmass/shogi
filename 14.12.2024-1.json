@@ -1,0 +1,25 @@
+{
+    "name": "Tony Crawford",
+    "age": 58,
+    "address": {
+        "street": "Michael Light",
+        "city": "Grahamtown",
+        "state": "Oregon",
+        "zip": "37826"
+    },
+    "contact": {
+        "phone": "688-346-7793x7035",
+        "servicePhone": "800100691"
+    },
+    "birthday": "1967-24-12",
+    "ip": "207.168.36.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Office understand baby information. Increase decide business style heavy interest experience democratic.\nEducation peace we view. These treatment wide.",
+        "bio": "Audience purpose result early parent by student moment.\nGarden thought better peace institution rate impact. Take inside whether rather know."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
