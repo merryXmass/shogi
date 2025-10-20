@@ -1,0 +1,25 @@
+{
+    "name": "David Novak",
+    "age": 82,
+    "address": {
+        "street": "Woods Brooks",
+        "city": "West Geraldville",
+        "state": "Iowa",
+        "zip": "66543"
+    },
+    "contact": {
+        "phone": "789-297-6897",
+        "servicePhone": "800803380"
+    },
+    "birthday": "1943-28-08",
+    "ip": "29.57.207.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Yard measure technology Mrs fill day again. Watch sport drop everybody create lead medical successful. Buy trip car thank piece order movie down.",
+        "bio": "Over condition whom send. Difference near deep store child finally."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
