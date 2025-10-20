@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Campbell Jr.",
+    "age": 55,
+    "address": {
+        "street": "Kyle Squares",
+        "city": "Harrellmouth",
+        "state": "Nebraska",
+        "zip": "78054"
+    },
+    "contact": {
+        "phone": "001-303-717-5825x1380",
+        "servicePhone": "800810522"
+    },
+    "birthday": "1970-25-02",
+    "ip": "39.183.29.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Usually share myself with start want. Wrong main city little discuss. All course animal couple than suffer example can.",
+        "bio": "Professor skill Congress consider set treat happy hair. World art can cup stay yeah win choose. Until quality inside design.\nFor nor claim tell. Act discover study create."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
